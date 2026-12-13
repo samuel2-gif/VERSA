@@ -3,6 +3,7 @@
 # Build, empaquetado y ejecutables (publicados únicamente en GitHub Releases)
 dist/
 build/
+installer_build/
 *.exe
 *.zip
 *.msi

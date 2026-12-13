@@ -31,18 +31,25 @@
 
 ---
 
-## Descarga Rápida (Windows `.exe`)
+## Instalación Fácil en Windows (Recomendado — Todo en Uno)
 
-No necesitas instalar Python para usar VERSA en Windows:
+No necesitas instalar Python, configurar consola ni descargar modelos a mano. El instalador oficial configura automáticamente **VERSA v1.0 + Ollama + el modelo `versa-3b-v2`** en tu equipo:
 
-1. Ve a la pestaña **[Releases](../../releases/latest)** y descarga **`VERSA_v1.0_Windows.zip`**.
-2. Descomprime la carpeta en tu equipo y ejecuta **`VERSA.exe`**.
-   > *Nota de Windows SmartScreen:* Al ser software libre sin firma digital comercial, Windows puede mostrar un aviso preventivo. Haz clic en **"Más información" → "Ejecutar de todas formas"**.
-3. *(Opcional para humanización con IA local)* Instala [Ollama](https://ollama.com) y descarga el modelo base público:
-   ```powershell
-   ollama pull qwen2.5:3b
-   ```
-   VERSA utiliza **`versa-3b-v2`** por defecto (soportando también **`versa-3b`**) y aplica **fallback automático a `qwen2.5:3b`** si no está instalado. Si Ollama no está activo, VERSA arranca en modo offline y te permite usar auditoría local, PDF e Imagen sin bloqueos.
+1. Entra a la pestaña **[Releases (`v1.0`)](https://github.com/samuel2-gif/VERSA/releases/tag/v1.0)** y descarga estos **3 archivos en la misma carpeta**:
+   - `Instalar_VERSA_v1.0.exe` (~2.2 MB)
+   - `Instalar_VERSA_v1.0-1.bin` (~1.40 GB)
+   - `Instalar_VERSA_v1.0-2.bin` (~743 MB)
+2. Haz doble clic en **`Instalar_VERSA_v1.0.exe`** y sigue el asistente en español (no requiere permisos de administrador).
+   - El instalador instala Ollama en silencio si no lo tienes, registra automáticamente `versa-3b-v2` y elimina los archivos temporales al terminar para ahorrar espacio.
+   - > *Nota de Windows SmartScreen:* Al ser software libre sin firma digital comercial, Windows puede mostrar un aviso preventivo. Haz clic en **"Más información" → "Ejecutar de todas formas"**.
+
+### Alternativa Portable (`.zip` sin modelo incluido)
+
+Si ya tienes Ollama configurado o prefieres la versión ligera sin instalador:
+
+1. Descarga **`VERSA_v1.0_Windows.zip`** desde **[Releases (`v1.0`)](https://github.com/samuel2-gif/VERSA/releases/tag/v1.0)**.
+2. Descomprime la carpeta y ejecuta **`VERSA.exe`**.
+3. *(Opcional)* Si no tienes `versa-3b-v2`, instala [Ollama](https://ollama.com) y ejecuta `ollama pull qwen2.5:3b` (fallback automático). Sin Ollama, VERSA arranca en modo offline y permite usar auditoría local, PDF e Imagen sin bloqueos.
 
 ---
 
