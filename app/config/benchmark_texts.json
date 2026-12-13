@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "description": "Banco de Pruebas de Regresión (Benchmark) con los 5 textos de referencia del proyecto (Messi, ChatGPT, Balatas, Ingeniería Inversa, Química Orgánica).",
+  "texts": [
+    {
+      "id": "messi",
+      "title": "Messi",
+      "text_type": "narrativo",
+      "original_text": "En el vertiginoso mundo actual del fútbol profesional, Lionel Messi se ha consolidado como una leyenda absoluta cuya excelencia sostenida va más allá de las estadísticas tradicionales.\n\nAdemás, cabe destacar que su consagración en el Mundial de Qatar 2022 representó el capítulo más conmovedor de su carrera deportiva, alcanzando la gloria máxima y demostrando una resiliencia sin precedentes.",
+      "reference_humanized": "Hoy Lionel Messi destaca en el fútbol mundial. Durante casi veinte temporadas seguidas en Europa mantuvo números goleadores que ningún otro delantero pudo igualar.\n\nEl Mundial de Qatar 2022 cambió su historia. Allí levantó por fin la copa con Argentina tras superar partidos muy duros desde la primera ronda."
+    },
+    {
+      "id": "chatgpt",
+      "title": "ChatGPT",
+      "text_type": "academico",
+      "original_text": "En la era digital, los modelos de lenguaje como ChatGPT han emergido como un catalizador crucial para la automatización de tareas cognitivas, teniendo implicaciones sustanciales en la productividad empresarial.\n\nPor otro lado, es importante mencionar que la adopción de estas soluciones integrales requiere un análisis meticuloso de la veracidad de los datos, garantizando así un uso responsable de la inteligencia artificial.",
+      "reference_humanized": "Hoy programas como ChatGPT agilizan el trabajo diario. En muchas oficinas estas herramientas redactan borradores y resumen informes largos en cuestión de pocos segundos.\n\nPero conviene revisar siempre cada dato generado. Cuando un equipo verifica las fuentes antes de publicar un documento, evita errores graves frente a sus clientes."
+    },
+    {
+      "id": "balatas",
+      "title": "Balatas",
+      "text_type": "descriptivo",
+      "original_text": "El sistema de frenado automotriz depende fundamentalmente del estado de las balatas, las cuales generan la fricción necesaria contra el disco metálico, permitiendo detener el vehículo de manera segura.\n\nAsimismo, cabe señalar que el desgaste excesivo del material cerámico o semimetálico produce un chirrido agudo al frenar, reduciendo drásticamente la eficiencia operativa del automóvil en carretera.",
+      "reference_humanized": "Los frenos dependen del grosor de las balatas. Estas piezas presionan con fuerza el disco de acero para detener las cuatro ruedas en pocos metros.\n\nCon el uso diario esa pasta se gasta. Cuando empieza a sonar un chillido metálico al pisar el pedal, toca cambiarlas de inmediato en el taller."
+    },
+    {
+      "id": "ingenieria_inversa",
+      "title": "Ingeniería Inversa",
+      "text_type": "academico",
+      "original_text": "La ingeniería inversa constituye un proceso técnico mediante el cual se desensambla y analiza un software o dispositivo electrónico con el objetivo de comprender su arquitectura interna y funcionamiento.\n\nEn conclusión, esta metodología resulta invaluable para la ciberseguridad moderna, facilitando la detección de vulnerabilidades críticas y fomentando la interoperabilidad entre sistemas heredados.",
+      "reference_humanized": "La ingeniería inversa estudia aparatos o programas terminados. Los técnicos desarman cada pieza paso a paso para descubrir cómo fue construida su estructura por dentro.\n\nEn seguridad informática esta práctica ayuda muchísimo. Gracias a esas pruebas es posible detectar fallos ocultos a tiempo y conectar máquinas antiguas con programas nuevos."
+    },
+    {
+      "id": "quimica_organica",
+      "title": "Química Orgánica",
+      "text_type": "academico",
+      "original_text": "La química orgánica estudia la estructura y reactividad de las moléculas compuestas principalmente por enlaces covalentes de carbono e hidrógeno, formando cadenas complejas que sustentan la bioquímica celular.\n\nFinalmente, es fundamental destacar que la síntesis de polímeros e hidrocarburos a través de reacciones catalíticas ha permitido desarrollar materiales innovadores, transformando el panorama industrial contemporáneo.",
+      "reference_humanized": "La química orgánica analiza los compuestos del carbono. Sus átomos se unen con el hidrógeno en cadenas estables que forman la base de todas las células vivas.\n\nEn el laboratorio estas mezclas tienen miles de usos. Al combinar hidrocarburos y polímeros bajo calor controlado, las plantas fabrican desde plásticos resistentes hasta medicinas."
+    }
+  ],
+  "last_result": {
+    "timestamp": "2026-12-08 10:00:40",
+    "trigger_source": "post-calibración",
+    "promedio_simple_ai": 7.4,
+    "mad_ai": 6.3,
+    "ai_global_realista": 11.2,
+    "human_global": 83.7,
+    "previous_ai_global_realista": 19.5,
+    "delta_vs_previous": -8.3,
+    "trend": "mejoró",
+    "summary_badge": "Último Benchmark (post-calibración): 11.2% IA (-8.3% vs anterior • Prom: 7.4% • MAD: ±6.3%)",
+    "per_text_results": [
+      {
+        "id": "messi",
+        "title": "Messi",
+        "text_type": "narrativo",
+        "ai_probability": 16.0,
+        "human_probability": 80.4,
+        "mad_ai": 11.9,
+        "vetoed": false
+      },
+      {
+        "id": "chatgpt",
+        "title": "ChatGPT",
+        "text_type": "academico",
+        "ai_probability": 2.1,
+        "human_probability": 94.3,
+        "mad_ai": 0.0,
+        "vetoed": false
+      },
+      {
+        "id": "balatas",
+        "title": "Balatas",
+        "text_type": "descriptivo",
+        "ai_probability": 2.1,
+        "human_probability": 94.3,
+        "mad_ai": 0.0,
+        "vetoed": false
+      },
+      {
+        "id": "ingenieria_inversa",
+        "title": "Ingeniería Inversa",
+        "text_type": "academico",
+        "ai_probability": 14.6,
+        "human_probability": 55.5,
+        "mad_ai": 10.9,
+        "vetoed": false
+      },
+      {
+        "id": "quimica_organica",
+        "title": "Química Orgánica",
+        "text_type": "academico",
+        "ai_probability": 2.3,
+        "human_probability": 93.9,
+        "mad_ai": 0.2,
+        "vetoed": false
+      }
+    ]
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-08 10:00:40",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 7.4,
+      "mad_ai": 6.3,
+      "ai_global_realista": 11.2,
+      "human_global": 83.7,
+      "previous_ai_global_realista": 19.5,
+      "delta_vs_previous": -8.3,
+      "trend": "mejoró",
+      "summary_badge": "Último Benchmark (post-calibración): 11.2% IA (-8.3% vs anterior • Prom: 7.4% • MAD: ±6.3%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 16.0,
+          "human_probability": 80.4,
+          "mad_ai": 11.9,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 94.3,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 94.3,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 14.6,
+          "human_probability": 55.5,
+          "mad_ai": 10.9,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.3,
+          "human_probability": 93.9,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06 16:19:50",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 12.2,
+      "mad_ai": 12.0,
+      "ai_global_realista": 19.5,
+      "human_global": 79.7,
+      "previous_ai_global_realista": 19.5,
+      "delta_vs_previous": 0.0,
+      "trend": "igual",
+      "summary_badge": "Último Benchmark (post-calibración): 19.5% IA (0.0% vs anterior • Prom: 12.2% • MAD: ±12.0%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 28.1,
+          "human_probability": 68.3,
+          "mad_ai": 16.2,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 94.3,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 94.3,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 26.5,
+          "human_probability": 47.8,
+          "mad_ai": 15.2,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 93.8,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05 21:43:45",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 12.2,
+      "mad_ai": 12.0,
+      "ai_global_realista": 19.5,
+      "human_global": 80.4,
+      "previous_ai_global_realista": 12.3,
+      "delta_vs_previous": 7.2,
+      "trend": "subió",
+      "summary_badge": "Último Benchmark (post-calibración): 19.5% IA (+7.2% vs anterior • Prom: 12.2% • MAD: ±12.0%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 28.1,
+          "human_probability": 69.2,
+          "mad_ai": 16.2,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 26.5,
+          "human_probability": 47.8,
+          "mad_ai": 15.2,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 94.8,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05 18:49:29",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 7.4,
+      "mad_ai": 8.3,
+      "ai_global_realista": 12.3,
+      "human_global": 89.9,
+      "previous_ai_global_realista": 10.4,
+      "delta_vs_previous": 1.9,
+      "trend": "subió",
+      "summary_badge": "Último Benchmark (post-calibración): 12.3% IA (+1.9% vs anterior • Prom: 7.4% • MAD: ±8.3%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 28.1,
+          "human_probability": 69.2,
+          "mad_ai": 16.2,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 94.8,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05 15:38:23",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 6.4,
+      "mad_ai": 6.7,
+      "ai_global_realista": 10.4,
+      "human_global": 90.9,
+      "previous_ai_global_realista": 2.2,
+      "delta_vs_previous": 8.2,
+      "trend": "subió",
+      "summary_badge": "Último Benchmark (post-calibración): 10.4% IA (+8.2% vs anterior • Prom: 6.4% • MAD: ±6.7%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 23.1,
+          "human_probability": 74.2,
+          "mad_ai": 13.1,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 95.2,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 94.8,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-23 22:46:15",
+      "trigger_source": "post-calibración",
+      "promedio_simple_ai": 2.2,
+      "mad_ai": 0.1,
+      "ai_global_realista": 2.2,
+      "human_global": 93.6,
+      "previous_ai_global_realista": 2.2,
+      "delta_vs_previous": 0.0,
+      "trend": "igual",
+      "summary_badge": "Último Benchmark (post-calibración): 2.2% IA (0.0% vs anterior • Prom: 2.2% • MAD: ±0.1%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 2.1,
+          "human_probability": 93.7,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 93.7,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 93.7,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 93.7,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 93.2,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-23 22:32:46",
+      "trigger_source": "base_inicial",
+      "promedio_simple_ai": 2.2,
+      "mad_ai": 0.1,
+      "ai_global_realista": 2.2,
+      "human_global": 93.3,
+      "previous_ai_global_realista": 30.9,
+      "delta_vs_previous": -28.7,
+      "trend": "mejoró",
+      "summary_badge": "Último Benchmark (base_inicial): 2.2% IA (-28.7% vs anterior • Prom: 2.2% • MAD: ±0.1%)",
+      "per_text_results": [
+        {
+          "id": "messi",
+          "title": "Messi",
+          "text_type": "narrativo",
+          "ai_probability": 2.1,
+          "human_probability": 93.4,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 93.4,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "balatas",
+          "title": "Balatas",
+          "text_type": "descriptivo",
+          "ai_probability": 2.1,
+          "human_probability": 93.4,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "ingenieria_inversa",
+          "title": "Ingeniería Inversa",
+          "text_type": "academico",
+          "ai_probability": 2.1,
+          "human_probability": 93.4,
+          "mad_ai": 0.0,
+          "vetoed": false
+        },
+        {
+          "id": "quimica_organica",
+          "title": "Química Orgánica",
+          "text_type": "academico",
+          "ai_probability": 2.4,
+          "human_probability": 93.0,
+          "mad_ai": 0.2,
+          "vetoed": false
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-23 17:00:00",
+      "trigger_source": "base_inicial",
+      "promedio_simple_ai": 28.4,
+      "mad_ai": 4.2,
+      "ai_global_realista": 30.9,
+      "human_global": 64.1,
+      "previous_ai_global_realista": 35.0,
+      "delta_vs_previous": -4.1,
+      "trend": "mejoró",
+      "summary_badge": "Último Benchmark post-calibración: 30.9% IA (-4.1% vs anterior • Prom: 28.4% • MAD: ±4.2%)"
+    }
+  ]
+}

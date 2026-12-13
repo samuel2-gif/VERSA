@@ -1,0 +1,15 @@
+{
+  "active_profile_id": "extracted_image",
+  "active_profile_name": "Extraída de muestra_ia_neon.png",
+  "is_custom": true,
+  "reference_image": "C:\\Users\\jsama\\OneDrive\\Escritorio\\humanizar textos\\app\\assets\\samples\\muestra_ia_neon.png",
+  "roles": {
+    "fondo": "#FAF3E9",
+    "texto_principal": "#1E2229",
+    "texto_secundario": "#5C5D5F",
+    "acento_primario": "#FB2765",
+    "acento_secundario": "#AA19D5",
+    "superficie_suave": "#FADFDC",
+    "borde": "#D7D2CB"
+  }
+}

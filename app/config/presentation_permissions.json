@@ -1,0 +1,18 @@
+{
+  "allow_palette_interception": true,
+  "allow_typography_override": true,
+  "block_ai_neon_colors": true,
+  "enforce_asymmetric_editorial_layout": true,
+  "enforce_real_internet_images_only": true,
+  "active_palette_id": "prensa_nordica",
+  "active_typography_id": "editorial_serif_sans",
+  "custom_palette": {
+    "bg_hex": "#F2EFE9",
+    "header_bg_hex": "#232C33",
+    "primary_hex": "#4A6274",
+    "accent_hex": "#C2842F",
+    "text_hex": "#222629",
+    "muted_hex": "#756F67",
+    "card_bg_hex": "#E6E1D8"
+  }
+}

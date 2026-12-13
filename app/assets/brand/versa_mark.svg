@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="versaEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="versaSlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="55%" stop-color="#2E5A4B"/>
+      <stop offset="100%" stop-color="#142E25"/>
+    </linearGradient>
+  </defs>
+  <!-- Left arm of V -->
+  <path d="M22 22 L42 22 L65 92 L53 106 L44 92 Z" fill="url(#versaEmerald)"/>
+  <!-- Right lower arm of V -->
+  <path d="M53 106 L65 92 L85 48 L101 44 L74 106 Z" fill="url(#versaSlate)"/>
+  <!-- Feather quill sweeping diagonally across V -->
+  <path d="M32 108 C42 74 64 42 108 16 C92 38 78 58 64 78 C54 90 42 98 32 108 Z" fill="url(#versaEmerald)"/>
+  <path d="M40 94 C58 68 78 44 108 16 C103 44 92 64 72 74 C60 80 48 86 40 94 Z" fill="url(#versaSlate)"/>
+</svg>

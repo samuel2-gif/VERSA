@@ -1,0 +1,50 @@
+# VERSA v1.0 — Git Ignore
+
+# Build, empaquetado y ejecutables (publicados únicamente en GitHub Releases)
+dist/
+build/
+*.exe
+*.zip
+*.msi
+*.spec.bak
+
+# Entrenamiento LoRA, pesos grandes y respaldos locales
+lora_training/
+backups/
+Proyecto_Humanizacion_IA/
+tmp_pdf_inspection/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Cachés, temporales y entorno virtual Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+*.jsonl
+*.tmp
+*.bak
+.venv/
+venv/
+env/
+
+# Estado regenerable y respaldos internos de configuración
+app/config/rules_vector_db/
+app/config/learning_data.backup.json
+app/logs/
+app/assets/animations/raw/
+app/assets/animations/processed/
+app/assets/animations/*.gif
+app/assets/animations/*.mp4
+app/assets/samples/*.pdf
+app/assets/samples/*.png
+app/assets/samples/real_web_photos/
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

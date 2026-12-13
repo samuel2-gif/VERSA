@@ -1,0 +1,120 @@
+{
+  "schema_version": 2,
+  "description": "Patrones sintácticos compuestos de la Capa 3 del Juez Interno (penalización dura e independiente de -10 a -15 puntos al puntaje estimado de humanidad) y ejemplos contrastados para el refuerzo dinámico desde logs/debug_candidatas.json.",
+  "realistic_ai_target_threshold": 52.0,
+  "realistic_ai_target_range": [50.0, 55.0],
+  "families": [
+    {
+      "family_id": "familia_a_correlativas",
+      "family_code": "Familia A",
+      "name": "Construcciones correlativas con estructura fija",
+      "humanity_penalty": 14.0,
+      "preventive_rule": "PROHIBIDO usar construcciones correlativas fijas como «no solo X sino que también Y», «no solo X sino Y», «tanto X como Y» o «si bien X también Y».",
+      "negative_examples": [
+        "no solo optimiza el tiempo, sino que también reduce los costos",
+        "tanto en el laboratorio como en la planta industrial",
+        "si bien presenta riesgos técnicos, también aporta velocidad"
+      ],
+      "patterns": [
+        {
+          "id": "correlativa_no_solo_sino_que_tambien",
+          "label": "Familia A: no solo X sino que también Y",
+          "regex": "\\bno\\s+s[oó]lo\\b[^.!?]{1,160}\\bsino\\s+que\\s+tambi[eé]n\\b",
+          "penalty": 15.0,
+          "contrasted_example": "No escribas: «no solo reduce costos, sino que también ahorra tiempo» → Escribe: «Reduce los costos y además ahorra tiempo en la planta»."
+        },
+        {
+          "id": "correlativa_no_solo_sino",
+          "label": "Familia A: no solo X sino Y",
+          "regex": "\\bno\\s+s[oó]lo\\b[^.!?]{1,160}\\bsino\\s+(?!que\\s+tambi[eé]n\\b)(?:que\\s+)?(?:tambi[eé]n\\b|adem[aá]s\\b|[a-záéíóúüñ]{2,})",
+          "penalty": 14.0,
+          "contrasted_example": "No escribas: «no solo afecta al motor, sino a toda la red» → Escribe: «Afecta al motor y al resto de la red eléctrica»."
+        },
+        {
+          "id": "correlativa_tanto_como",
+          "label": "Familia A: tanto X como Y",
+          "regex": "\\btanto\\s+(?:en|para|por|desde|con|el|la|los|las|un|una|su|sus|[a-záéíóúüñ]{3,18})\\b[^.!?;]{1,95}\\bcomo\\s+(?:en|para|por|desde|con|el|la|los|las|un|una|su|sus|[a-záéíóúüñ]{3,18})\\b",
+          "penalty": 13.0,
+          "contrasted_example": "No escribas: «tanto en la oficina como en el taller» → Escribe: «En la oficina y en el taller pasa lo mismo»."
+        },
+        {
+          "id": "correlativa_si_bien_tambien",
+          "label": "Familia A: si bien X también Y",
+          "regex": "\\bsi\\s+bien\\b[^.!?]{2,150}\\btambi[eé]n\\b",
+          "penalty": 13.0,
+          "contrasted_example": "No escribas: «si bien el método es lento, también es seguro» → Escribe: «El método tarda un poco más, pero resulta muy seguro»."
+        }
+      ]
+    },
+    {
+      "family_id": "familia_b_cierres_impacto",
+      "family_code": "Familia B",
+      "name": "Cierres de impacto genérico formados por verbo + sustantivo abstracto",
+      "humanity_penalty": 14.0,
+      "preventive_rule": "PROHIBIDO usar cierres de impacto genérico como «abrió nuevas puertas», «enfrentar los retos actuales», «transformar el panorama», «marcar un hito» o «creando un impacto».",
+      "negative_examples": [
+        "abrió nuevas puertas para el desarrollo",
+        "enfrentar los retos actuales del sector",
+        "transformar el panorama tecnológico",
+        "marcar un hito en la industria",
+        "creando un impacto duradero"
+      ],
+      "patterns": [
+        {
+          "id": "cierre_abrio_nuevas_puertas",
+          "label": "Familia B: abrió nuevas puertas",
+          "regex": "\\babr(?:ir|e|en|iendo|i[oó]|ir[aá]|ir[aá]n|ieron)\\s+(?:nuevas\\s+)?puertas(?:\\s+(?:para|a|hacia|en))?\\b",
+          "penalty": 14.0,
+          "contrasted_example": "No escribas: «este hallazgo abrió nuevas puertas para el equipo» → Escribe: «gracias a este hallazgo el equipo probó otros materiales»."
+        },
+        {
+          "id": "cierre_enfrentar_retos_actuales",
+          "label": "Familia B: enfrentar los retos actuales",
+          "regex": "\\b(?:enfrent(?:ar|a|an|ando|[oó])|abord(?:ar|a|an|ando|[oó])|super(?:ar|a|an|ando|[oó])|afront(?:ar|a|an|ando|[oó]))\\s+los\\s+(?:grandes\\s+|nuevos\\s+|complejos\\s+|m[uú]ltiples\\s+)?(?:retos|desaf[ií]os)(?:\\s+(?:actuales|modernos|contempor[aá]neos|del\\s+futuro|de\\s+hoy))?\\b",
+          "penalty": 14.0,
+          "contrasted_example": "No escribas: «permite enfrentar los retos actuales de la fábrica» → Escribe: «ayuda a resolver las fallas diarias de la fábrica»."
+        },
+        {
+          "id": "cierre_transformar_panorama",
+          "label": "Familia B: transformar el panorama",
+          "regex": "\\b(?:transform(?:ar|a|an|ando|[oó]|ar[aá])|redefin(?:ir|e|en|iendo|i[oó]|ir[aá])|revolucion(?:ar|a|an|ando|[oó]|ar[aá]))\\s+el\\s+panorama\\b",
+          "penalty": 14.0,
+          "contrasted_example": "No escribas: «logró transformar el panorama energético» → Escribe: «cambió la forma en que la ciudad consume electricidad»."
+        },
+        {
+          "id": "cierre_marcar_un_hito",
+          "label": "Familia B: marcar un hito",
+          "regex": "\\bmarc(?:ar|a|an|ando|[oó]|ar[aá]|aron)\\s+un\\s+(?:nuevo\\s+|verdadero\\s+|importante\\s+)?hito(?:\\s+en)?\\b",
+          "penalty": 14.0,
+          "contrasted_example": "No escribas: «el proyecto logró marcar un hito en la medicina» → Escribe: «fue la primera vez que los médicos aplicaron esa cirugía con éxito»."
+        },
+        {
+          "id": "cierre_creando_un_impacto",
+          "label": "Familia B: creando un impacto",
+          "regex": "\\b(?:cre(?:ar|a|an|ando|[oó])|gener(?:ar|a|an|ando|[oó]))\\s+un\\s+(?:gran\\s+|profundo\\s+|fuerte\\s+)?impacto\\b",
+          "penalty": 13.0,
+          "contrasted_example": "No escribas: «creando un impacto positivo en los usuarios» → Escribe: «y por eso los usuarios terminan sus trámites en la mitad del tiempo»."
+        }
+      ]
+    },
+    {
+      "family_id": "familia_c_enumeraciones_tripartitas",
+      "family_code": "Familia C",
+      "name": "Enumeraciones tripartitas con preposición variada",
+      "humanity_penalty": 15.0,
+      "preventive_rule": "PROHIBIDO construir enumeraciones tripartitas con preposición variada donde aparece «X con ..., Y a través de ... y Z mediante ...» en la misma oración o en oraciones consecutivas.",
+      "negative_examples": [
+        "mejora la precisión con sensores ópticos, acelera el cálculo a través de redes locales y asegura la estabilidad mediante controles automáticos"
+      ],
+      "patterns": [
+        {
+          "id": "tripartita_con_atraves_mediante",
+          "label": "Familia C: X con ..., Y a través de ... y Z mediante ...",
+          "regex": "\\b(?:con|mediante|a\\s+trav[eé]s\\s+de|por\\s+medio\\s+de)\\s+[^.;!?]{2,85}[,.;!?]\\s+[^.;!?]{0,65}\\b(?:a\\s+trav[eé]s\\s+de|mediante|con|por\\s+medio\\s+de|gracias\\s+a)\\s+[^.;!?]{2,85}(?:[,.;!?]?\\s+(?:y|e)\\s+|[,.;!?]\\s+)[^.;!?]{0,65}\\b(?:mediante|a\\s+trav[eé]s\\s+de|por\\s+medio\\s+de|con|gracias\\s+a)\\s+[^.;!?]{2,85}",
+          "penalty": 15.0,
+          "contrasted_example": "No escribas: «mide la presión con válvulas, envía alertas a través de sensores y corrige fallos mediante motores» → Escribe: «Las válvulas miden la presión y los sensores avisan si algo falla para que el motor lo corrija»."
+        }
+      ]
+    }
+  ]
+}
