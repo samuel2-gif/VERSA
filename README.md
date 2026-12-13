@@ -104,6 +104,6 @@ Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0 (
 
 VERSA es 100% gratuito, local y de código abierto. Si te resulta útil en tus estudios o trabajo y deseas apoyar su desarrollo y mantenimiento continuo:
 
-- **GitHub Sponsors:** *(próximamente — enlace configurable)*
-- **Ko-fi / Buy Me a Coffee:** *(próximamente — enlace configurable)*
+- **GitHub Sponsors:** *(próximamente)*
+- **Ko-fi / Buy Me a Coffee:** *(próximamente)*
 - También puedes ayudar dejando una estrella en el repositorio, reportando bugs o compartiendo el proyecto.
